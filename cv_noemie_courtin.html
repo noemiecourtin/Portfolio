@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Noémie Courtin – Assistante administrative et comptable</title>
+  <meta name="description" content="CV de Noémie Courtin, assistante administrative et comptable.">
+  <style>
+    :root {
+      --bg: #f7f9fc;
+      --surface: #ffffff;
+      --text: #1d2733;
+      --muted: #5b6878;
+      --accent: #4477aa;
+      --accent-soft: #e6eef7;
+      --border: #d9e2ee;
+      --radius: 14px;
+      --shadow: 0 6px 24px rgba(30, 60, 100, 0.08);
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0f1620;
+        --surface: #17212d;
+        --text: #e7edf5;
+        --muted: #9aa8ba;
+        --accent: #7fa8d6;
+        --accent-soft: #1f2e40;
+        --border: #263548;
+        --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+        color-scheme: dark;
+      }
+    }
+    :root[data-theme="dark"] {
+      --bg: #0f1620;
+      --surface: #17212d;
+      --text: #e7edf5;
+      --muted: #9aa8ba;
+      --accent: #7fa8d6;
+      --accent-soft: #1f2e40;
+      --border: #263548;
+      --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+      color-scheme: dark;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.6;
+      background: var(--bg);
+      color: var(--text);
+      padding-top: env(safe-area-inset-top, 0px);
+    }
+    a { color: var(--accent); }
+    .container { max-width: 980px; margin: 0 auto; padding: 0 1.25rem; }
+
+    /* Navigation */
+    .nav {
+      position: sticky;
+      top: env(safe-area-inset-top, 0px);
+      z-index: 10;
+      background: color-mix(in srgb, var(--surface) 88%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav .container {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem; min-height: 56px; flex-wrap: wrap;
+    }
+    .brand { font-weight: 700; text-decoration: none; color: var(--text); letter-spacing: 0.02em; }
+    .nav ul { list-style: none; display: flex; gap: 1.1rem; margin: 0; padding: 0; flex-wrap: wrap; }
+    .nav a { text-decoration: none; color: var(--muted); font-size: 0.95rem; }
+    .nav a:hover { color: var(--accent); }
+
+    /* Hero */
+    .hero { padding: 4.5rem 0 3rem; }
+    .eyebrow {
+      display: inline-block; font-size: 0.8rem; text-transform: uppercase;
+      letter-spacing: 0.12em; color: var(--accent); background: var(--accent-soft);
+      padding: 0.3rem 0.8rem; border-radius: 999px; margin: 0 0 1rem;
+    }
+    h1 {
+      font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.1;
+      margin: 0 0 0.5rem; letter-spacing: -0.02em;
+    }
+    h1 span { color: var(--accent); }
+    .role { font-size: 1.2rem; color: var(--accent); margin: 0 0 1.25rem; font-weight: 500; }
+    .intro { max-width: 680px; color: var(--muted); font-size: 1.05rem; margin: 0 0 1.75rem; }
+    .contact-list {
+      display: flex; flex-wrap: wrap; gap: 0.6rem 1.2rem; list-style: none;
+      padding: 0; margin: 0;
+    }
+    .contact-list li {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 999px; padding: 0.4rem 0.9rem; font-size: 0.92rem;
+    }
+    .contact-list a { text-decoration: none; color: var(--text); }
+
+    /* Sections */
+    section { padding: 3rem 0; border-top: 1px solid var(--border); }
+    .section-head { margin-bottom: 1.75rem; }
+    .section-num { font-size: 0.85rem; color: var(--accent); font-weight: 600; letter-spacing: 0.1em; }
+    h2 { font-size: 1.7rem; margin: 0.2rem 0 0.4rem; letter-spacing: -0.01em; }
+    .section-sub { color: var(--muted); margin: 0; }
+
+    .grid { display: grid; gap: 1.25rem; grid-template-columns: 1fr; }
+    @media (min-width: 760px) {
+      .grid-2 { grid-template-columns: 1fr 1fr; }
+    }
+
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.4rem 1.5rem; box-shadow: var(--shadow);
+    }
+    .card h3 { margin: 0 0 0.25rem; font-size: 1.1rem; }
+    .card .org { color: var(--accent); font-weight: 600; margin: 0 0 0.2rem; font-size: 0.95rem; }
+    .card .meta { color: var(--muted); font-size: 0.88rem; margin: 0 0 0.75rem; }
+    .card p { margin: 0.5rem 0 0; color: var(--text); }
+
+    .tag {
+      display: inline-block; font-size: 0.82rem; padding: 0.2rem 0.6rem;
+      border-radius: 6px; background: var(--accent-soft); color: var(--accent);
+      margin: 0.2rem 0.3rem 0.2rem 0;
+    }
+
+    .subhead {
+      font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em;
+      color: var(--muted); margin: 2.25rem 0 1rem; font-weight: 600;
+    }
+
+    ul.checks { list-style: none; padding: 0; margin: 0; }
+    ul.checks li {
+      position: relative; padding: 0.45rem 0 0.45rem 1.6rem;
+      border-bottom: 1px dashed var(--border);
+    }
+    ul.checks li:last-child { border-bottom: none; }
+    ul.checks li::before {
+      content: "✓"; position: absolute; left: 0; top: 0.45rem;
+      color: var(--accent); font-weight: 700;
+    }
+
+    .timeline { display: grid; gap: 1rem; }
+    .item {
+      background: var(--surface); border: 1px solid var(--border);
+      border-left: 4px solid var(--accent); border-radius: var(--radius);
+      padding: 1.2rem 1.4rem; box-shadow: var(--shadow);
+    }
+    .item .date {
+      font-size: 0.82rem; color: var(--accent); font-weight: 600;
+      letter-spacing: 0.04em; margin: 0 0 0.25rem;
+    }
+    .item h3 { margin: 0; font-size: 1.05rem; }
+    .item .org { margin: 0.15rem 0 0; color: var(--muted); font-size: 0.93rem; }
+
+    .skills-cloud { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .skills-cloud span {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 999px; padding: 0.4rem 0.9rem; font-size: 0.92rem;
+    }
+
+    .qualities { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .qualities span {
+      background: var(--accent); color: #fff; border-radius: 999px;
+      padding: 0.35rem 0.9rem; font-size: 0.92rem; font-weight: 500;
+    }
+    :root[data-theme="dark"] .qualities span,
+    :root:not([data-theme="light"]) .qualities span { color: #0f1620; }
+
+    .summary-box {
+      background: linear-gradient(135deg, var(--accent-soft), var(--surface));
+      border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 1.5rem 1.6rem; font-size: 1.05rem;
+    }
+
+    footer { padding: 2.5rem 0 3rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.92rem; }
+    footer .container { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
+
+    @media print {
+      .nav { display: none; }
+      body { background: #fff; color: #000; }
+      .card, .item { box-shadow: none; }
+      section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav" aria-label="Navigation principale">
+    <div class="container">
+      <a class="brand" href="#accueil">NC</a>
+      <ul>
+        <li><a href="#experiences">Expériences</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="accueil">
+    <div class="container">
+      <span class="eyebrow">Curriculum vitae</span>
+      <h1>Noémie <span>Courtin</span></h1>
+      <p class="role">Assistante administrative et comptable</p>
+      <p class="intro">Rigoureuse et polyvalente, je souhaite mettre mon expérience en comptabilité et en gestion administrative au service de votre entreprise.</p>
+      <ul class="contact-list">
+        <li><a href="mailto:noemie.courtin03@gmail.com">noemie.courtin03@gmail.com</a></li>
+        <li><a href="tel:0783246215">07 83 24 62 15</a></li>
+        <li>7 Rue de la Vendée, Le Longeron, 49710 Sèvremoine</li>
+        <li>Permis B</li>
+      </ul>
+    </div>
+  </header>
+
+  <section id="experiences">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num">01 / Expérience</span>
+        <h2>Parcours professionnel</h2>
+        <p class="section-sub">Administratif, comptable et polyvalence en production.</p>
+      </div>
+
+      <p class="subhead">Domaine administratif et comptable</p>
+      <div class="timeline">
+        <article class="item">
+          <p class="date">CDI · 2026</p>
+          <h3>Assistante administrative</h3>
+          <p class="org">ND Bois &amp; Métal, Villedieu - La Blouère</p>
+        </article>
+        <article class="item">
+          <p class="date">Apprentissage · 2023 – 2025</p>
+          <h3>Comptable</h3>
+          <p class="org">ND Bois &amp; Métal, Villedieu - La Blouère</p>
+        </article>
+        <article class="item">
+          <p class="date">Stage · 2023</p>
+          <h3>Secrétaire comptable</h3>
+          <p class="org">Garage AD, Saint-Aubin-des-Ormeaux</p>
+        </article>
+        <article class="item">
+          <p class="date">Stage · 2023</p>
+          <h3>Comptable</h3>
+          <p class="org">CPIE Loire Anjou, Beaupréau</p>
+        </article>
+        <article class="item">
+          <p class="date">Stage · 2022</p>
+          <h3>Assistante commerciale, secrétaire comptable, infographiste</h3>
+          <p class="org">Dynamic, Mortagne-sur-Sèvre</p>
+        </article>
+      </div>
+
+      <p class="subhead">Autres domaines</p>
+      <div class="timeline">
+        <article class="item">
+          <p class="date">Travail intérimaire · 2022, 2023, 2025</p>
+          <h3>Préparatrice de commandes et étiquetage</h3>
+          <p class="org">ID Logistics, Les Herbiers</p>
+        </article>
+        <article class="item">
+          <p class="date">CDD · 2022</p>
+          <h3>Ouvrière arboricole</h3>
+          <p class="org">Verger de la Septière, Sèvremoine</p>
+        </article>
+        <article class="item">
+          <p class="date">Stage · 2022</p>
+          <h3>Infographiste</h3>
+          <p class="org">Service communication, Mairie de Sèvremoine</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="competences">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num">02 / Savoir-faire</span>
+        <h2>Compétences</h2>
+        <p class="section-sub">Comptabilité, gestion administrative et outils bureautiques.</p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Comptabilité et gestion</h3>
+          <ul class="checks">
+            <li>Réalisation de la facturation</li>
+            <li>Suivi des notes de frais</li>
+            <li>Saisie d'écritures comptables (achats, ventes, encaissements, paiements)</li>
+            <li>Suivi de la trésorerie</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Ressources humaines et communication</h3>
+          <ul class="checks">
+            <li>Saisie et suivi des heures travaillées du personnel</li>
+            <li>Préparation des éléments de paie</li>
+            <li>Réalisation de supports de communication (affiche, flyer…)</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="subhead">Outils maîtrisés</p>
+      <div class="skills-cloud">
+        <span>Excel</span>
+        <span>Word</span>
+        <span>Outlook</span>
+        <span>EBP Comptabilité</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="formation">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num">03 / Parcours</span>
+        <h2>Formation</h2>
+      </div>
+      <div class="timeline">
+        <article class="item">
+          <p class="date">2023 – 2025</p>
+          <h3>BTS Comptabilité Gestion</h3>
+          <p class="org">Lycée Europe Robert Schuman</p>
+        </article>
+        <article class="item">
+          <p class="date">2023</p>
+          <h3>Prépa Clés Avenir</h3>
+          <p class="org">Cités Caritas Formation</p>
+        </article>
+        <article class="item">
+          <p class="date">2021 – 2022</p>
+          <h3>Certificat supérieur de formation professionnelle (infographie)</h3>
+          <p class="org">MJM Graphic Design</p>
+        </article>
+        <article class="item">
+          <p class="date">2018 – 2021</p>
+          <h3>Baccalauréat</h3>
+          <p class="org">Lycée Champ Blanc</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="qualites">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num">04 / Personnalité</span>
+        <h2>Qualités et loisirs</h2>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>Qualités</h3>
+          <div class="qualities">
+            <span>Rigoureuse</span>
+            <span>Organisée</span>
+            <span>Ponctuelle</span>
+            <span>Sérieuse</span>
+            <span>Sens de l'observation</span>
+            <span>Esprit d'équipe</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Loisirs</h3>
+          <div class="skills-cloud">
+            <span>Le dessin</span>
+            <span>La lecture</span>
+            <span>Le macramé</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-num">05 / Contact</span>
+        <h2>Pour aller plus loin</h2>
+      </div>
+      <div class="summary-box">
+        <p style="margin:0 0 0.75rem">Une opportunité, un échange ou un entretien ? N'hésitez pas à me contacter.</p>
+        <p style="margin:0"><a href="mailto:noemie.courtin03@gmail.com">noemie.courtin03@gmail.com</a> · <a href="tel:0783246215">07 83 24 62 15</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <span>© 2026 Noémie Courtin</span>
+      <a href="#accueil">Retour en haut ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>
