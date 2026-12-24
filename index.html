@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Noémie Courtin – Assistante administrative et comptable</title>
   <meta name="description" content="CV de Noémie Courtin, assistante administrative et comptable.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #f7f9fc;
@@ -76,28 +79,37 @@
     .nav a:hover { color: var(--accent); }
 
     /* Hero */
-    .hero { padding: 4.5rem 0 3rem; }
+    .hero {
+      padding: 4.5rem 0 3rem;
+      background: #5d0109;
+      color: #fff8ee;
+      font-family: "Montserrat", Arial, sans-serif;
+    }
     .eyebrow {
       display: inline-block; font-size: 0.8rem; text-transform: uppercase;
-      letter-spacing: 0.12em; color: var(--accent); background: var(--accent-soft);
+      letter-spacing: 0.12em; color: #5d0109; background: #f3e7e5;
       padding: 0.3rem 0.8rem; border-radius: 999px; margin: 0 0 1rem;
     }
-    h1 {
+    .hero h1 {
+      color: #fff8ee;
+      font-family: "Montserrat", Arial, sans-serif;
       font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.1;
       margin: 0 0 0.5rem; letter-spacing: -0.02em;
+      font-weight: 700;
     }
-    h1 span { color: inherit; }
-    .role { font-size: 1.2rem; color: var(--accent); margin: 0 0 1.25rem; font-weight: 500; }
-    .intro { max-width: 680px; color: var(--muted); font-size: 1.05rem; margin: 0 0 1.75rem; }
+    .hero h1 span { color: inherit; }
+    .hero .role { font-size: 1.2rem; color: #fff8ee; margin: 0 0 1.25rem; font-weight: 600; }
+    .hero .intro { max-width: 680px; color: #f0dfdc; font-size: 1.05rem; margin: 0 0 1.75rem; }
     .contact-list {
       display: flex; flex-wrap: wrap; gap: 0.6rem 1.2rem; list-style: none;
       padding: 0; margin: 0;
     }
     .contact-list li {
-      background: var(--surface); border: 1px solid var(--border);
+      background: transparent; border: 1px solid rgba(255, 248, 238, 0.65);
       border-radius: 999px; padding: 0.4rem 0.9rem; font-size: 0.92rem;
+      color: #fff8ee;
     }
-    .contact-list a { text-decoration: none; color: var(--text); }
+    .contact-list a { text-decoration: none; color: #fff8ee; }
 
     /* Sections */
     section { padding: 3rem 0; border-top: 1px solid var(--border); }
