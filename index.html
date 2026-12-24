@@ -124,13 +124,16 @@
     }
 
     .card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 1.4rem 1.5rem; box-shadow: var(--shadow);
+      background: #5d0109; color: #fff8ee;
+      border: 1px solid #5d0109;
+      border-radius: var(--radius); padding: 1.4rem 1.5rem;
+      box-shadow: var(--shadow);
+      font-family: "Montserrat", Arial, sans-serif;
     }
-    .card h3 { margin: 0 0 0.25rem; font-size: 1.1rem; }
-    .card .org { color: var(--accent); font-weight: 600; margin: 0 0 0.2rem; font-size: 0.95rem; }
-    .card .meta { color: var(--muted); font-size: 0.88rem; margin: 0 0 0.75rem; }
-    .card p { margin: 0.5rem 0 0; color: var(--text); }
+    .card h3 { margin: 0 0 0.25rem; font-size: 1.1rem; color: #fff8ee; font-family: "Montserrat", Arial, sans-serif; }
+    .card .org { color: #f0dfdc; font-weight: 600; margin: 0 0 0.2rem; font-size: 0.95rem; }
+    .card .meta { color: #f0dfdc; font-size: 0.88rem; margin: 0 0 0.75rem; }
+    .card p { margin: 0.5rem 0 0; color: #fff8ee; }
 
     .tag {
       display: inline-block; font-size: 0.82rem; padding: 0.2rem 0.6rem;
@@ -146,12 +149,13 @@
     ul.checks { list-style: none; padding: 0; margin: 0; }
     ul.checks li {
       position: relative; padding: 0.45rem 0 0.45rem 1.6rem;
-      border-bottom: 1px dashed var(--border);
+      border-bottom: 1px dashed rgba(255, 248, 238, 0.28);
+      color: #fff8ee;
     }
     ul.checks li:last-child { border-bottom: none; }
     ul.checks li::before {
       content: "✓"; position: absolute; left: 0; top: 0.45rem;
-      color: var(--accent); font-weight: 700;
+      color: #fff8ee; font-weight: 700;
     }
 
     .timeline { display: grid; gap: 1rem; }
@@ -172,14 +176,19 @@
       background: var(--surface); border: 1px solid var(--border);
       border-radius: 999px; padding: 0.4rem 0.9rem; font-size: 0.92rem;
     }
+    .card .skills-cloud span {
+      background: transparent;
+      border-color: rgba(255, 248, 238, 0.55);
+      color: #fff8ee;
+      font-family: "Montserrat", Arial, sans-serif;
+    }
 
     .qualities { display: flex; flex-wrap: wrap; gap: 0.5rem; }
     .qualities span {
-      background: var(--accent); color: #fff; border-radius: 999px;
+      background: #7d2630; color: #fff8ee; border-radius: 999px;
       padding: 0.35rem 0.9rem; font-size: 0.92rem; font-weight: 500;
+      font-family: "Montserrat", Arial, sans-serif;
     }
-    :root[data-theme="dark"] .qualities span,
-    :root:not([data-theme="light"]) .qualities span { color: #0f1620; }
 
     .summary-box {
       background: linear-gradient(135deg, var(--accent-soft), var(--surface));
